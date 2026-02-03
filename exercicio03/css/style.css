@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.azulFundo {
+    background-color: blue;
+}
+
+.vermelhoFundo {
+    background-color: red;
+}
+
+.verdeFundo {
+    background-color: green;
+}

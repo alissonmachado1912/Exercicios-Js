@@ -1,0 +1,13 @@
+.quadrado {
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+}
+
+.azul {
+    background-color: blue;
+}
+
+.vermelho {
+    background-color: red;
+}
